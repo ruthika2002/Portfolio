@@ -1,47 +1,54 @@
-# Ruthika's Portfolio
+# Hi there, I'm Ruthika! 👋
 
-A personal portfolio website for Ruthika, an MBA Graduate specializing in HR and Marketing. The website elegantly showcases her education, professional experience, skills, and certifications.
+**MBA Graduate specializing in HR and Marketing**
 
-## Features
+Passionate about people, business growth, and creating meaningful workplace experiences. I thrive on teamwork, organizational development, and leveraging analytics to drive both marketing and human resource strategies.
 
-- **Responsive Design**: Adapts beautifully to mobile, tablet, and desktop screens.
-- **Dark/Light Mode**: Toggle between light and dark themes for user preference.
-- **Interactive UI**: Includes smooth scrolling, dynamic typing effects, and engaging micro-animations.
-- **Comprehensive Sections**:
-  - **About Me**: A brief introduction and professional career objectives.
-  - **Education**: A timeline of academic achievements (MBA, B.COM, PUC, SSLC).
-  - **Experience**: Professional journey, sales experience, and HR internships.
-  - **Skills**: Categorized into HR & Management, Marketing & Sales, Soft Skills, and Technical.
-  - **Certifications**: Relevant certificates and courses completed.
-  - **Contact**: Direct links to email, phone, and social platforms.
+---
 
-## Technologies Used
+### 🚀 About Me
+- 🎓 **Education:** MBA in HR & Marketing, Visvesvaraya Technological University (2023 - 2025)
+- 💼 **Experience:** Sales Associate at Trent Ltd. | Former HR Intern at KIOCL Limited
+- 🌱 **Learning:** Expanding my knowledge in Business Analytics & Text Mining using Python.
+- 🎯 **Career Goals:** Looking to leverage my skills in HR Generalist roles, Talent Acquisition, Learning & Development, or Marketing & Business Development.
+- 🌍 **Languages:** English, Hindi, Kannada, Marathi
 
-- **HTML5**: For semantic structural layout.
-- **CSS3 (Vanilla)**: For styling, utilizing modern design trends like glassmorphism, CSS variables, and flexbox/grid layouts.
-- **JavaScript**: For interactive functionality including the preloader, mobile navigation menu, theme toggling, and dynamic text effects.
-- **Font Awesome**: For scalable vector icons used throughout the design.
-- **Google Fonts**: Utilizing 'Inter' and 'Poppins' for clean, modern typography.
+---
 
-## Setup & Local Development
+### 🛠️ Skills & Expertise
 
-1. Clone or download the repository to your local machine.
-2. Open the project folder (`ruthika portfolio`).
-3. Simply double-click `index.html` to open it in your default web browser, or use a local development server (like VS Code's Live Server extension) for live-reloading.
+**HR & Management**
+<br>
+`Human Resource Management` `Recruitment` `Employee Engagement` `Training & Development` `Leadership`
 
-## Project Structure
+**Marketing & Sales**
+<br>
+`Marketing` `Sales` `Customer Relationship Management (CRM)` `Business Analytics`
 
-```text
-├── index.html          # Main HTML document outlining the page structure
-├── style.css           # Styling rules, animations, and responsive breakpoints
-├── script.js           # Interactive logic for toggles and visual effects
-├── profile_image.jpg   # Profile photo used in the hero section
-└── Ruthika_Resume.pdf  # Downloadable resume document
-```
+**Soft Skills**
+<br>
+`Communication` `Teamwork` `Problem Solving` `Time Management` `Adaptability`
 
-## Contact
+**Technical Tools**
+<br>
+`Microsoft Office` `Python Basics` `Data Analysis`
 
-- **Email**: [ruthikakarande22@gmail.com](mailto:ruthikakarande22@gmail.com)
-- **Phone**: [8748933947](tel:8748933947)
-- **LinkedIn**: [Ruthika's Profile](https://www.linkedin.com/in/ruthika-9395b0282)
-- **GitHub**: [ruthika2002](https://github.com/ruthika2002/)
+---
+
+### 🏆 Certifications
+- **NPTEL Soft Skill Development** - IIT Kharagpur
+- **Business Analytics & Text Mining using Python** - NPTEL Skill India
+- **PGDCA** - Post Graduate Diploma in Computer Applications
+- **Certificate in Computer Application**
+
+---
+
+### 🌐 Connect with Me
+
+- 📧 **Email:** [ruthikakarande22@gmail.com](mailto:ruthikakarande22@gmail.com)
+- 💼 **LinkedIn:** [Ruthika's LinkedIn Profile](https://www.linkedin.com/in/ruthika-9395b0282)
+- 💻 **Portfolio:** [View My Personal Portfolio](#) *(Replace `#` with your hosted website link!)*
+
+<!--
+**ruthika2002/ruthika2002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+-->
