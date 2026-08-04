@@ -47,7 +47,7 @@ Passionate about people, business growth, and creating meaningful workplace expe
 
 - 📧 **Email:** [ruthikakarande22@gmail.com](mailto:ruthikakarande22@gmail.com)
 - 💼 **LinkedIn:** [Ruthika's LinkedIn Profile](https://www.linkedin.com/in/ruthika-9395b0282)
-- 💻 **Portfolio:** [View My Personal Portfolio](#) *(Replace `#` with your hosted website link!)*
+- 💻 **Portfolio:** [View My Personal Portfolio](ruthika.netlify.app) 
 
 <!--
 **ruthika2002/ruthika2002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
